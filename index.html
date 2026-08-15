@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Investasi Rumput Laut - PT Garuda Aura Citra Tarakan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            950: '#082f49',
+                        },
+                        seaweed: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans selection:bg-seaweed-500 selection:text-white">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-ocean-600 to-seaweed-600 flex items-center justify-center text-white text-xl shadow-md">
+                    🌊
+                </div>
+                <div>
+                    <span class="text-lg font-extrabold bg-gradient-to-r from-ocean-700 to-seaweed-700 bg-clip-text text-transparent">PT Garuda Aura Citra</span>
+                    <span class="block text-xs text-slate-500 font-semibold tracking-wide">Tarakan, Kalimantan Utara</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#tentang" class="hover:text-ocean-600 transition">Tentang Kami</a>
+                <a href="#galeri" class="hover:text-ocean-600 transition">Galeri Lapangan</a>
+                <a href="#market-data" class="hover:text-ocean-600 transition">Data Pasar Nyata</a>
+                <a href="#keuntungan" class="hover:text-ocean-600 transition">Keuntungan</a>
+                <a href="#katalog" class="hover:text-ocean-600 transition">Paket Investasi</a>
+                <a href="#kalkulator" class="hover:text-ocean-600 transition">Kalkulator ROI</a>
+            </nav>
+            <div>
+                <a href="#kontak" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white font-semibold text-sm shadow-lg shadow-ocean-600/25 transition-all transform hover:-translate-y-0.5">
+                    Mulai Berinvestasi
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <section class="relative overflow-hidden bg-gradient-to-br from-ocean-950 via-ocean-900 to-slate-900 text-white py-24 lg:py-32">
+            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:24px_24px]"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-seaweed-500/20 border border-seaweed-500/30 text-seaweed-300 text-xs font-bold tracking-wider uppercase shadow-inner">
+                            <span class="w-2 h-2 rounded-full bg-seaweed-400 animate-pulse"></span>
+                            <span>Pusat Budidaya Tarakan, Kalimantan Utara</span>
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white">
+                            Investasi Emas Hijau Lautan Tarakan: <span class="text-seaweed-300 block sm:inline font-extrabold">Budidaya Rumput Laut Modern</span>
+                        </h1>
+                        <p class="text-lg sm:text-xl text-slate-100 font-normal max-w-2xl leading-relaxed">
+                            Bergabunglah bersama <strong class="text-white font-semibold">PT Garuda Aura Citra</strong> di Kota Tarakan. Nikmati profit bersih nyata sebesar <span class="text-seaweed-300 font-bold underline decoration-seaweed-400 underline-offset-4">30% hingga 40% per siklus panen (setiap 45 hari)</span> didukung harga pasar komoditas ekspor karagenan berkualitas tinggi.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+                            <a href="#katalog" class="px-8 py-4 rounded-xl bg-seaweed-600 hover:bg-seaweed-500 text-white font-bold text-center shadow-xl shadow-seaweed-600/30 transition-all transform hover:-translate-y-1">
+                                Lihat Katalog Paket 📦
+                            </a>
+                            <a href="#market-data" class="px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-center backdrop-blur-md transition-all">
+                                Data Harga Pasar Nyata 📊
+                            </a>
+                        </div>
+                        <div class="grid grid-cols-3 gap-6 pt-8 border-t border-slate-700/80">
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-black text-white">Rp 2,5 Juta</p>
+                                <p class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Modal Mulai Dari</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-black text-seaweed-400">30% - 40%</p>
+                                <p class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Profit Bersih / Siklus 45 Hari</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-black text-ocean-300">Rp 21.000</p>
+                                <p class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Harga Pasar Kering / Kg</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5">
+                        <div class="relative mx-auto max-w-md lg:max-w-none">
+                            <div class="absolute -inset-2 bg-gradient-to-r from-seaweed-500 to-ocean-500 rounded-3xl blur-2xl opacity-25"></div>
+                            <div class="relative bg-slate-900/90 border border-slate-700/80 rounded-3xl p-6 sm:p-8 shadow-2xl backdrop-blur-xl">
+                                <h3 class="text-xl font-bold text-white mb-4 flex items-center justify-between">
+                                    <span>Ringkasan Proyek Aktif</span>
+                                    <span class="text-xs bg-ocean-500/20 text-ocean-300 px-3 py-1 rounded-full border border-ocean-500/30 font-semibold">Tarakan Batch #04</span>
+                                </h3>
+                                <div class="space-y-4">
+                                    <div class="bg-slate-950/70 p-4 rounded-2xl border border-slate-800">
+                                        <div class="flex justify-between text-sm mb-2">
+                                            <span class="text-slate-400">Lokasi Tambak:</span>
+                                            <span class="text-white font-semibold">Perairan Tarakan, Kaltara</span>
+                                        </div>
+                                        <div class="flex justify-between text-sm mb-2">
+                                            <span class="text-slate-400">Total Kapasitas:</span>
+                                            <span class="text-white font-semibold">50 Hektar Longline</span>
+                                        </div>
+                                        <div class="flex justify-between text-sm mb-2">
+                                            <span class="text-slate-400">Pencapaian Pendanaan:</span>
+                                            <span class="text-seaweed-400 font-bold">24% Terkumpul</span>
+                                        </div>
+                                        <div class="w-full bg-slate-800 h-2.5 rounded-full mt-3 overflow-hidden p-0.5 border border-slate-700">
+                                            <div class="bg-gradient-to-r from-seaweed-500 to-ocean-400 h-full rounded-full w-[24%] transition-all duration-1000"></div>
+                                        </div>
+                                    </div>
+                                    <div class="p-4 rounded-2xl bg-seaweed-950/40 border border-seaweed-500/30 text-sm text-slate-200">
+                                        ✨ <strong class="text-white font-bold">Highlight:</strong> Terintegrasi langsung dengan pabrik pengolahan karagenan ekspor di Kalimantan Utara.
+                                    </div>
+                                    <a href="#kontak" class="block w-full py-3.5 bg-gradient-to-r from-seaweed-600 to-seaweed-700 hover:from-seaweed-500 hover:to-seaweed-600 text-white font-bold text-center rounded-xl shadow-lg shadow-seaweed-600/30 transition">
+                                        Amankan Slot Investor Sekarang
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="market-data" class="py-24 bg-white border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <span class="text-ocean-700 font-bold text-xs tracking-widest uppercase bg-ocean-50 px-4 py-1.5 rounded-full border border-ocean-100 shadow-sm">Data Ekonomi Nyata</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Transparansi Harga Pasar & Ekonomi Panen di Tarakan</h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Berdasarkan data Dinas Perikanan Kota Tarakan dan mitra eksportir karagenan, berikut adalah parameter harga nyata per kilogram rumput laut (jenis <em class="text-slate-900 font-semibold">Eucheuma cottonii</em>) saat ini.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-7 shadow-sm">
+                        <div class="text-xs font-bold text-ocean-700 uppercase tracking-wider mb-2">Grade A - Kering Ekspor</div>
+                        <div class="text-3xl font-black text-slate-900 mb-1">Rp 21.000 <span class="text-sm font-normal text-slate-500">/ kg</span></div>
+                        <p class="text-xs text-slate-600 mb-4">Kadar air di bawah 40%, siap serap pabrik pengolahan ekspor.</p>
+                        <div class="bg-ocean-50 text-ocean-800 text-xs p-3 rounded-xl font-medium">Standard acuan utama margin profit tertinggi investor PT Garuda Aura Citra.</div>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-7 shadow-sm">
+                        <div class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-2">Kondisi Lembab / Semi-Kering</div>
+                        <div class="text-3xl font-black text-slate-900 mb-1">Rp 13.000 - 14.000 <span class="text-sm font-normal text-slate-500">/ kg</span></div>
+                        <p class="text-xs text-slate-600 mb-4">Rumput laut dengan penjemuran awal di tingkat penampumpul.</p>
+                        <div class="bg-amber-50 text-amber-800 text-xs p-3 rounded-xl font-medium">Melalui fasilitas pengeringan terpusat PT Garuda Aura Citra, kualitas ditingkatkan menjadi Grade A.</div>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-7 shadow-sm">
+                        <div class="text-xs font-bold text-seaweed-700 uppercase tracking-wider mb-2">Rumput Laut Basah Segar</div>
+                        <div class="text-3xl font-black text-slate-900 mb-1">Rp 9.000 - 10.000 <span class="text-sm font-normal text-slate-500">/ kg</span></div>
+                        <p class="text-xs text-slate-600 mb-4">Hasil angkat langsung dari metode longline perairan Tarakan.</p>
+                        <div class="bg-seaweed-50 text-seaweed-800 text-xs p-3 rounded-xl font-medium">Biaya produksi per kg sangat efisien, menyisakan margin laba bersih 30%-40%.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <span class="text-ocean-700 font-bold text-xs tracking-widest uppercase bg-ocean-50 px-4 py-1.5 rounded-full border border-ocean-100 shadow-sm">Tentang PT Garuda Aura Citra</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Potensi Unggulan Rumput Laut di Kota Tarakan</h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        Berbasis di Kota Tarakan, Kalimantan Utara, PT Garuda Aura Citra mengelola kawasan pesisir dengan kondisi perairan jernih dan kaya nutrisi alami, menghasilkan komoditas ekspor bernilai tinggi.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-2xl bg-ocean-100 text-ocean-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-sm">
+                            📈
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Permintaan Ekspor Tinggi</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Standar kualitas grade A dengan harga pasar Rp 21.000/kg memastikan serapan pasar ekspor karagenan yang stabil dan menguntungkan.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-2xl bg-seaweed-100 text-seaweed-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-sm">
+                            ⏱️
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Siklus Cepat 45 Hari</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Hanya butuh 45 hari dari tanam hingga panen raya, menghasilkan perputaran profit tinggi yang konsisten sepanjang tahun.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-sm">
+                            🌱
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Mitra Nelayan Lokal</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Pemberdayaan nelayan pesisir Tarakan menggunakan teknologi longline modern untuk produktivitas dan kualitas hasil terbaik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri" class="py-24 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <span class="text-ocean-700 font-bold text-xs tracking-widest uppercase bg-ocean-50 px-4 py-1.5 rounded-full border border-ocean-100 shadow-sm">Dokumentasi Nyata</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Galeri Lapangan PT Garuda Aura Citra</h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        Potret asli aktivitas budidaya dan panen rumput laut unggulan kami langsung dari perairan Tarakan, Kalimantan Utara.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                    <!-- Image 1 (Lebar) -->
+                    <div class="md:col-span-2 group overflow-hidden rounded-3xl bg-slate-100 shadow-sm border border-slate-200">
+                        <img src="https://heaedfjyjpfvpddtgjhk.supabase.co/storage/v1/object/public/pictures/a.jpeg" alt="Dokumentasi Lapangan 1" class="w-full h-72 md:h-[400px] object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="md:col-span-1 group overflow-hidden rounded-3xl bg-slate-100 shadow-sm border border-slate-200">
+                        <img src="https://heaedfjyjpfvpddtgjhk.supabase.co/storage/v1/object/public/pictures/q.jpeg" alt="Dokumentasi Lapangan 2" class="w-full h-72 md:h-[400px] object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="md:col-span-1 group overflow-hidden rounded-3xl bg-slate-100 shadow-sm border border-slate-200">
+                        <img src="https://heaedfjyjpfvpddtgjhk.supabase.co/storage/v1/object/public/pictures/w.jpeg" alt="Dokumentasi Lapangan 3" class="w-full h-72 md:h-80 object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    </div>
+                    <!-- Image 4 -->
+                    <div class="md:col-span-1 group overflow-hidden rounded-3xl bg-slate-100 shadow-sm border border-slate-200">
+                        <img src="https://heaedfjyjpfvpddtgjhk.supabase.co/storage/v1/object/public/pictures/WhatsApp%20Image%202026-08-15%20at%2010.12.48.jpeg" alt="Dokumentasi Lapangan 4" class="w-full h-72 md:h-80 object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    </div>
+                    <!-- Image 5 -->
+                    <div class="md:col-span-1 group overflow-hidden rounded-3xl bg-slate-100 shadow-sm border border-slate-200">
+                        <img src="https://heaedfjyjpfvpddtgjhk.supabase.co/storage/v1/object/public/pictures/WhatsApp%20Image%202026-08-15%20at%2010.12.49.jpeg" alt="Dokumentasi Lapangan 5" class="w-full h-72 md:h-80 object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="keuntungan" class="py-24 bg-slate-100/70 border-y border-slate-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-seaweed-700 font-bold text-xs tracking-widest uppercase bg-seaweed-100 px-4 py-1.5 rounded-full border border-seaweed-200 shadow-sm">Keuntungan Investor</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Mengapa Berinvestasi Bersama Kami?</h2>
+                        <p class="text-slate-600 text-base leading-relaxed">
+                            Sistem investasi transparan berbasis data riil pasar Tarakan yang memprioritaskan keamanan modal dan bagi hasil tinggi.
+                        </p>
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-start space-x-3.5">
+                                <div class="w-7 h-7 rounded-full bg-seaweed-500 text-white flex items-center justify-center text-xs font-bold mt-0.5 shadow-sm">✓</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-base">Profit 30% - 40% Per Siklus</h4>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Pembagian laba bersih dibagikan secara proporsional setiap 45 hari langsung ke rekening Anda.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3.5">
+                                <div class="w-7 h-7 rounded-full bg-seaweed-500 text-white flex items-center justify-center text-xs font-bold mt-0.5 shadow-sm">✓</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-base">Dashboard Monitoring Transparan</h4>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Akses laporan perkembangan tambak, cuaca, dan jadwal panen real-time via aplikasi web.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3.5">
+                                <div class="w-7 h-7 rounded-full bg-seaweed-500 text-white flex items-center justify-center text-xs font-bold mt-0.5 shadow-sm">✓</div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-base">Kontrak & Legalitas Resmi</h4>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Perjanjian kerja sama investasi berbadan hukum dengan perlindungan mitigasi risiko penuh.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-md">
+                                <div class="text-4xl font-black text-ocean-600 mb-2">30-40%</div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-1">Profit Bersih / Siklus</h4>
+                                <p class="text-xs text-slate-500">Bagi hasil langsung dicairkan tiap 45 hari dari penjualan panen.</p>
+                            </div>
+                            <div class="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-md">
+                                <div class="text-4xl font-black text-seaweed-600 mb-2">Rp 21rb</div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-1">Harga Pasar Kering</h4>
+                                <p class="text-xs text-slate-500">Patokan harga aktual komoditas berkualitas ekspor di Tarakan.</p>
+                            </div>
+                            <div class="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-md">
+                                <div class="text-4xl font-black text-amber-600 mb-2">45 Hari</div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-1">Periode Siklus Panen</h4>
+                                <p class="text-xs text-slate-500">Waktu kilat untuk perputaran profit berlipat ganda.</p>
+                            </div>
+                            <div class="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-md">
+                                <div class="text-4xl font-black text-indigo-600 mb-2">B2B</div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-1">Kontrak Pabrik Tetap</h4>
+                                <p class="text-xs text-slate-500">Kerja sama langsung dengan industri pengolahan karagenan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="katalog" class="py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-20 space-y-4">
+                    <span class="text-ocean-700 font-bold text-xs tracking-widest uppercase bg-ocean-50 px-4 py-1.5 rounded-full border border-ocean-100 shadow-sm">Katalog Investasi</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Pilih Paket Penanaman Modal Sesuai Target Anda</h2>
+                    <p class="text-slate-600 text-base">
+                        Setiap paket memberikan tingkat profit bersih 30% - 40% per siklus 45 hari dengan pengelolaan profesional di perairan Tarakan.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch pt-8">
+                    
+                    <!-- Package 1: Nano Starter -->
+                    <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 shadow-sm">
+                        <div>
+                            <div class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700 mb-4 tracking-wide">Paket Mikro</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Nano Starter</h3>
+                            <p class="text-slate-600 text-xs mb-6 leading-relaxed">Akses terjangkau bagi investor pemula untuk merasakan profit tinggi.</p>
+                            <div class="mb-6 pb-6 border-b border-slate-100">
+                                <span class="text-2xl sm:text-3xl font-black text-slate-900">Rp 2,5 Juta</span>
+                                <span class="text-slate-500 text-xs font-medium block mt-1">Modal minimum per slot</span>
+                            </div>
+                            <ul class="space-y-3.5 text-xs sm:text-sm text-slate-700 mb-8 font-medium">
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Luas Tambak: 125 m² (5 Longline)</span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Profit Panen: <strong class="text-slate-900">30% / siklus (45 hari)</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Estimasi: <strong class="text-seaweed-600">Rp 750rb / panen</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Laporan Bulanan via Aplikasi</span></li>
+                            </ul>
+                        </div>
+                        <a href="#kontak" onclick="selectPackage('Nano Starter - Rp 2,5 Juta')" class="block w-full py-3.5 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold text-center rounded-xl transition shadow-md text-sm">
+                            Pilih Paket Ini
+                        </a>
+                    </div>
+
+                    <!-- Package 2: Bronze -->
+                    <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 shadow-sm">
+                        <div>
+                            <div class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700 mb-4 tracking-wide">Paket Pemula</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Bronze Cultivator</h3>
+                            <p class="text-slate-600 text-xs mb-6 leading-relaxed">Pilihan tepat untuk portofolio komoditas bahari dengan hasil optimal.</p>
+                            <div class="mb-6 pb-6 border-b border-slate-100">
+                                <span class="text-2xl sm:text-3xl font-black text-slate-900">Rp 5 Juta</span>
+                                <span class="text-slate-500 text-xs font-medium block mt-1">Modal minimum per slot</span>
+                            </div>
+                            <ul class="space-y-3.5 text-xs sm:text-sm text-slate-700 mb-8 font-medium">
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Luas Tambak: 250 m² (10 Longline)</span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Profit Panen: <strong class="text-slate-900">33% / siklus (45 hari)</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Estimasi: <strong class="text-seaweed-600">Rp 1,65 Juta / panen</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-600 font-bold">✓</span> <span>Laporan Bulanan via Aplikasi</span></li>
+                            </ul>
+                        </div>
+                        <a href="#kontak" onclick="selectPackage('Bronze Cultivator - Rp 5 Juta')" class="block w-full py-3.5 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold text-center rounded-xl transition shadow-md text-sm">
+                            Pilih Paket Ini
+                        </a>
+                    </div>
+
+                    <!-- Package 3: Silver (Featured) -->
+                    <div class="bg-slate-900 text-white border-2 border-seaweed-500 rounded-3xl p-6 sm:p-7 flex flex-col justify-between shadow-2xl relative transform lg:-translate-y-4">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-seaweed-500 to-seaweed-600 text-white text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg whitespace-nowrap z-10">
+                            🔥 Paling Populer
+                        </div>
+                        <div class="pt-3">
+                            <div class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-seaweed-500/20 text-seaweed-300 border border-seaweed-500/40 mb-4 tracking-wide">Paket Pertumbuhan</div>
+                            <h3 class="text-xl font-extrabold text-white mb-2">Silver Enterprise</h3>
+                            <p class="text-slate-300 text-xs mb-6 leading-relaxed">Pilihan favorit investor untuk hasil keuntungan maksimal.</p>
+                            <div class="mb-6 pb-6 border-b border-slate-800">
+                                <span class="text-2xl sm:text-3xl font-black text-white">Rp 25 Juta</span>
+                                <span class="text-slate-400 text-xs font-medium block mt-1">Modal minimum per slot</span>
+                            </div>
+                            <ul class="space-y-3.5 text-xs sm:text-sm text-slate-200 mb-8 font-medium">
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-400 font-bold">✓</span> <span>Luas Tambak: 1.500 m² (60 Longline)</span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-400 font-bold">✓</span> <span>Profit Panen: <strong class="text-seaweed-300 font-bold">37% / siklus (45 hari)</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-400 font-bold">✓</span> <span>Estimasi: <strong class="text-seaweed-300">Rp 9,25 Juta / panen</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-seaweed-400 font-bold">✓</span> <span>Laporan Mingguan & Foto Drone</span></li>
+                            </ul>
+                        </div>
+                        <a href="#kontak" onclick="selectPackage('Silver Enterprise - Rp 25 Juta')" class="block w-full py-3.5 px-4 bg-seaweed-600 hover:bg-seaweed-500 text-white font-bold text-center rounded-xl shadow-lg shadow-seaweed-600/40 transition text-sm">
+                            Pilih Paket Ini
+                        </a>
+                    </div>
+
+                    <!-- Package 4: Gold -->
+                    <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 shadow-sm">
+                        <div>
+                            <div class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 mb-4 tracking-wide">Paket Strategis</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Gold Institutional</h3>
+                            <p class="text-slate-600 text-xs mb-6 leading-relaxed">Didesain khusus untuk investor kakap dan korporasi agribisnis.</p>
+                            <div class="mb-6 pb-6 border-b border-slate-100">
+                                <span class="text-2xl sm:text-3xl font-black text-slate-900">Rp 100 Juta</span>
+                                <span class="text-slate-500 text-xs font-medium block mt-1">Modal minimum per slot</span>
+                            </div>
+                            <ul class="space-y-3.5 text-xs sm:text-sm text-slate-700 mb-8 font-medium">
+                                <li class="flex items-center space-x-2.5"><span class="text-amber-600 font-bold">✓</span> <span>Luas Tambak: 7.000 m² (Blok Eksklusif)</span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-amber-600 font-bold">✓</span> <span>Profit Panen: <strong class="text-amber-600 font-bold">40% / siklus (45 hari)</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-amber-600 font-bold">✓</span> <span>Estimasi: <strong class="text-amber-600">Rp 40 Juta / panen</strong></span></li>
+                                <li class="flex items-center space-x-2.5"><span class="text-amber-600 font-bold">✓</span> <span>Manajer Akun Khusus (VIP)</span></li>
+                            </ul>
+                        </div>
+                        <a href="#kontak" onclick="selectPackage('Gold Institutional - Rp 100 Juta')" class="block w-full py-3.5 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold text-center rounded-xl transition shadow-md text-sm">
+                            Pilih Paket Ini
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kalkulator" class="py-24 bg-gradient-to-b from-slate-100 to-white border-t border-slate-200">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white border border-slate-200/90 rounded-3xl shadow-2xl p-8 sm:p-12">
+                    <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                        <span class="text-ocean-700 font-bold text-xs tracking-widest uppercase bg-ocean-50 px-4 py-1.5 rounded-full border border-ocean-100 shadow-sm">Simulasi Finansial</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Kalkulator Estimasi Keuntungan Riil</h2>
+                        <p class="text-slate-600 text-sm leading-relaxed">Simulasikan potensi profit besar 30% - 40% per siklus panen (45 hari) berdasarkan harga pasar aktual rumput laut kering Rp 21.000/kg di Tarakan.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Jumlah Modal Investasi (Rp):</label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-slate-500 font-bold">Rp</span>
+                                    <input type="text" id="investInput" value="25.000.000" class="w-full pl-12 pr-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl font-bold text-slate-900 text-lg focus:ring-2 focus:ring-ocean-500 focus:outline-none transition" oninput="formatCurrency(this); calculateROI();">
+                                </div>
+                                <p class="text-xs text-slate-500 mt-1.5 font-medium">Minimal investasi Rp 2.500.000</p>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Pilih Paket / Tingkat Profit Per Siklus:</label>
+                                <select id="paketSelect" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl font-semibold text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition" onchange="calculateROI()">
+                                    <option value="0.30">Nano Starter (Profit 30% / 45 hari)</option>
+                                    <option value="0.33">Bronze Cultivator (Profit 33% / 45 hari)</option>
+                                    <option value="0.37" selected>Silver Enterprise (Profit 37% / 45 hari)</option>
+                                    <option value="0.40">Gold Institutional (Profit 40% / 45 hari)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Durasi / Jumlah Siklus Panen:</label>
+                                <select id="durasiSelect" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl font-semibold text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition" onchange="calculateROI()">
+                                    <option value="1">1 Siklus Panen (45 Hari)</option>
+                                    <option value="2">2 Siklus Panen (90 Hari)</option>
+                                    <option value="4" selected>4 Siklus Panen (6 Bulan)</option>
+                                    <option value="8">8 Siklus Panen (1 Tahun)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-br from-ocean-950 to-slate-900 text-white p-8 rounded-3xl shadow-xl space-y-6 border border-slate-800">
+                            <h3 class="text-lg font-bold text-slate-200 border-b border-slate-800 pb-3 flex items-center justify-between">
+                                <span>Hasil Proyeksi Kalkulasi</span>
+                                <span class="text-xs bg-seaweed-500/20 text-seaweed-300 px-3 py-1 rounded-full border border-seaweed-500/30">Berdasarkan Pasar Tarakan</span>
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <span class="text-xs text-slate-400 block uppercase tracking-wider font-semibold mb-1">Total Keuntungan Bersih (Profit):</span>
+                                    <span id="totalProfit" class="text-3xl sm:text-4xl font-black text-seaweed-400">Rp 37.000.000</span>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-slate-400 block uppercase tracking-wider font-semibold mb-1">Total Nilai Akhir (Modal + Profit):</span>
+                                    <span id="totalReturn" class="text-2xl sm:text-3xl font-black text-white">Rp 62.000.000</span>
+                                </div>
+                                <div class="pt-3 border-t border-slate-800 flex justify-between text-xs text-slate-300 font-medium">
+                                    <span>Pencairan Bagi Hasil:</span>
+                                    <span class="font-bold text-white">Setiap 45 Hari (Tiap Siklus)</span>
+                                </div>
+                                <div class="flex justify-between text-xs text-slate-300 font-medium">
+                                    <span>Patokan Harga Kering:</span>
+                                    <span class="font-bold text-seaweed-300">Rp 21.000 / Kg (Grade A)</span>
+                                </div>
+                            </div>
+
+                            <a href="#kontak" class="block w-full py-3.5 bg-seaweed-600 hover:bg-seaweed-500 text-white font-bold text-center rounded-xl shadow-lg shadow-seaweed-600/30 transition">
+                                Amankan Estimasi Ini Sekarang 🚀
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Transparent calculation breakdown with real metrics -->
+                    <div class="mt-10 pt-8 border-t border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-600">
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
+                            <h4 class="font-bold text-slate-900 text-sm flex items-center space-x-2"><span>📊</span><span>Keuntungan 30% - 40% Per Siklus</span></h4>
+                            <p class="leading-relaxed text-slate-600">
+                                Investor mendapatkan bagi hasil riil bersumber dari penjualan panen rumput laut kering Grade A di harga pasar <strong class="text-slate-900">Rp 21.000 / kg</strong>:
+                            </p>
+                            <ul class="list-disc pl-4 space-y-1 text-slate-600 pt-1">
+                                <li>Nano Starter (Rp 2,5 Juta): <strong>30% / siklus</strong></li>
+                                <li>Bronze (Rp 5 Juta): <strong>33% / siklus</strong></li>
+                                <li>Silver (Rp 25 Juta): <strong>37% / siklus</strong></li>
+                                <li>Gold (Rp 100 Juta): <strong>40% / siklus</strong></li>
+                            </ul>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
+                            <h4 class="font-bold text-slate-900 text-sm flex items-center space-x-2"><span>🧮</span><span>Rumus Perhitungan Profit Nyata</span></h4>
+                            <p class="leading-relaxed text-slate-600">
+                                Perhitungan transparan per siklus panen:
+                            </p>
+                            <div class="bg-white p-2.5 rounded-xl border border-slate-200 font-mono text-[11px] text-slate-900 font-bold my-1">
+                                Profit = Modal × % Profit Siklus × Jumlah Siklus
+                            </div>
+                            <p class="text-slate-500">Contoh Modal Rp 2,5 Juta (Nano Starter) selama 1 siklus 45 hari: Rp 2,5 Juta × 30% = Rp 750.000 profit bersih langsung cair!</p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 shadow-sm space-y-1.5">
+                            <h4 class="font-bold text-slate-900 text-sm flex items-center space-x-2"><span>🔄</span><span>Total Nilai Akhir (Modal + Profit)</span></h4>
+                            <p class="leading-relaxed text-slate-600">
+                                Merupakan <strong class="text-slate-900">jumlah keseluruhan</strong> dana pokok modal awal ditambah seluruh profit bersih akumulatif selama siklus yang dipilih, siap ditarik atau direinvestasi kembali.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <span class="text-ocean-700 font-bold text-xs tracking-widest uppercase bg-ocean-50 px-4 py-1.5 rounded-full border border-ocean-100 shadow-sm">FAQ & Keamanan</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Pertanyaan yang Sering Diajukan</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">Dari mana asal keuntungan 30% - 40% tersebut?</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Keuntungan berasal dari penjualan langsung rumput laut kering Grade A ke pabrik pengolahan ekspor di Tarakan dengan harga referensi nyata Rp 21.000/kg, dipotong biaya operasional efisien metode longline.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">Kapan pembagian hasil (profit sharing) dicairkan?</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Pencairan dilakukan otomatis setiap 45 hari setelah masa panen rampung dan komoditas terjual ke pabrik mitra.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">Apakah ada bukti legalitas kontrak investasi?</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Ya, setiap investor menerima Sertifikat Slot Tambak dan Perjanjian Kerja Sama (PKS) bermeterai sah sesuai hukum Republik Indonesia.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-slate-900 text-base mb-2">Bisakah saya mengunjungi lokasi tambak di Tarakan?</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Tentu! Kami menyelenggarakan agenda "Investor Trip" berkala bagi investor paket Silver dan Gold untuk melihat langsung proses budidaya di perairan Tarakan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="py-24 bg-gradient-to-b from-slate-50 to-ocean-950 text-slate-900">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white border border-slate-200/90 rounded-3xl shadow-2xl p-8 sm:p-12 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-seaweed-100 rounded-full blur-3xl opacity-55 -mr-20 -mt-20 pointer-events-none"></div>
+                    <div class="text-center max-w-xl mx-auto mb-10 space-y-3 relative z-10">
+                        <span class="text-seaweed-700 font-bold text-xs tracking-widest uppercase bg-seaweed-50 px-4 py-1.5 rounded-full border border-seaweed-100 shadow-sm">Pendaftaran Investor</span>
+                        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Mulai Investasi Rumput Laut Anda</h2>
+                        <p class="text-slate-600 text-sm">Isi formulir di bawah ini untuk mengamankan slot atau berkonsultasi langsung dengan tim advisory kami di Tarakan.</p>
+                    </div>
+
+                    <form id="investorForm" onsubmit="handleFormSubmit(event)" class="space-y-6 relative z-10">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Nama Lengkap (Sesuai KTP):</label>
+                                <input type="text" id="namaLengkap" required placeholder="Cth: Budi Santoso" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Nomor WhatsApp Aktif:</label>
+                                <input type="tel" id="noTelp" required placeholder="Cth: 081234567890" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Alamat Email:</label>
+                                <input type="email" id="emailInvestor" required placeholder="budi@example.com" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">Pilihan Paket Investasi:</label>
+                                <select id="selectedPackageInput" class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl font-semibold text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition">
+                                    <option value="Nano Starter - Rp 2,5 Juta">Nano Starter - Rp 2,5 Juta (Profit 30%)</option>
+                                    <option value="Bronze Cultivator - Rp 5 Juta">Bronze Cultivator - Rp 5 Juta (Profit 33%)</option>
+                                    <option value="Silver Enterprise - Rp 25 Juta" selected>Silver Enterprise - Rp 25 Juta (Profit 37%)</option>
+                                    <option value="Gold Institutional - Rp 100 Juta">Gold Institutional - Rp 100 Juta (Profit 40%)</option>
+                                    <option value="Custom Nominal">Custom Nominal / Konsultasi Lainnya</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Catatan / Pertanyaan Tambahan (Opsional):</label>
+                            <textarea id="catatan" rows="3" placeholder="Tuliskan pertanyaan atau rencana nominal khusus jika ada..." class="w-full px-4 py-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:ring-2 focus:ring-ocean-500 focus:outline-none transition"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 bg-gradient-to-r from-ocean-600 to-seaweed-600 hover:from-ocean-700 hover:to-seaweed-700 text-white font-extrabold text-base rounded-xl shadow-xl shadow-ocean-600/30 transition-all transform hover:-translate-y-0.5">
+                            Kirim Formulir Pendaftaran Investor 🚀
+                        </button>
+                    </form>
+
+                    <!-- Success Message Box -->
+                    <div id="successMessage" class="hidden mt-8 p-8 bg-seaweed-50 border border-seaweed-200 rounded-3xl text-center space-y-3">
+                        <div class="w-14 h-14 bg-seaweed-500 text-white rounded-full flex items-center justify-center mx-auto text-3xl font-black shadow-md">✓</div>
+                        <h3 class="text-xl font-extrabold text-seaweed-900">Pendaftaran Berhasil Terkirim!</h3>
+                        <p class="text-sm text-seaweed-700 max-w-md mx-auto leading-relaxed">Terima kasih telah bergabung. Tim Investor Relations kami di Tarakan, Kalimantan Utara akan segera menghubungi Anda melalui WhatsApp dalam waktu maksimal 1x24 jam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-ocean-600 to-seaweed-600 flex items-center justify-center text-white font-bold text-sm">
+                    🌊
+                </div>
+                <span class="text-white font-bold text-base">PT Garuda Aura Citra - Tarakan, Kaltara</span>
+            </div>
+            <p class="text-xs text-slate-500 text-center md:text-left font-medium">
+                © 2026 PT Garuda Aura Citra. Seluruh hak cipta dilindungi undang-undang.
+            </p>
+            <div class="flex space-x-6 text-sm font-medium">
+                <a href="#tentang" class="hover:text-white transition">Kebijakan Privasi</a>
+                <a href="#katalog" class="hover:text-white transition">Syarat & Ketentuan</a>
+                <a href="#kontak" class="hover:text-white transition">Hubungi Kami</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Supabase client
+        const SUPABASE_URL = 'https://heaedfjyjpfvpddtgjhk.supabase.co';
+        const SUPABASE_KEY = 'sb_publishable_uuIu1DiiNhS4aHc3ZSxqrg_F4punPvO';
+        const supabaseClient = window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY) : null;
+
+        // Format number with Indonesian dot separators
+        function formatCurrency(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value === '') {
+                input.value = '';
+                return;
+            }
+            input.value = Number(value).toLocaleString('id-ID');
+        }
+
+        // Select package helper from catalog buttons
+        function selectPackage(packageName) {
+            const selectElement = document.getElementById('selectedPackageInput');
+            for (let i = 0; i < selectElement.options.length; i++) {
+                if (selectElement.options[i].text.includes(packageName.split(' - ')[0])) {
+                    selectElement.selectedIndex = i;
+                    break;
+                }
+            }
+            
+            // Sync calculator amount and package dropdown
+            const investInput = document.getElementById('investInput');
+            const paketSelect = document.getElementById('paketSelect');
+            if (packageName.includes('2,5 Juta')) {
+                investInput.value = '2.500.000';
+                paketSelect.value = '0.30';
+            } else if (packageName.includes('5 Juta')) {
+                investInput.value = '5.000.000';
+                paketSelect.value = '0.33';
+            } else if (packageName.includes('25 Juta')) {
+                investInput.value = '25.000.000';
+                paketSelect.value = '0.37';
+            } else if (packageName.includes('100 Juta')) {
+                investInput.value = '100.000.000';
+                paketSelect.value = '0.40';
+            }
+            calculateROI();
+        }
+
+        // Calculate ROI simulation accurately per cycle (30%-40%) based on Tarakan real market economics
+        function calculateROI() {
+            const rawValue = document.getElementById('investInput').value.replace(/\./g, '');
+            const principal = parseFloat(rawValue) || 0;
+            const profitRate = parseFloat(document.getElementById('paketSelect').value);
+            const cycles = parseInt(document.getElementById('durasiSelect').value);
+
+            const totalProfit = principal * profitRate * cycles;
+            const totalReturn = principal + totalProfit;
+
+            document.getElementById('totalProfit').innerText = 'Rp ' + Math.round(totalProfit).toLocaleString('id-ID');
+            document.getElementById('totalReturn').innerText = 'Rp ' + Math.round(totalReturn).toLocaleString('id-ID');
+        }
+
+        // Handle form submission and save to Supabase database
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            const nama = document.getElementById('namaLengkap').value;
+            const noTelp = document.getElementById('noTelp').value;
+            const email = document.getElementById('emailInvestor').value;
+            const paket = document.getElementById('selectedPackageInput').value;
+            const catatan = document.getElementById('catatan').value;
+
+            if (supabaseClient) {
+                try {
+                    await supabaseClient
+                        .from('investors')
+                        .insert([
+                            { 
+                                nama_lengkap: nama, 
+                                no_telp: noTelp, 
+                                email: email, 
+                                paket: paket, 
+                                catatan: catatan,
+                                created_at: new Date().toISOString() 
+                            }
+                        ]);
+                } catch (err) {
+                    console.error('Supabase submission note:', err);
+                }
+            }
+
+            const form = document.getElementById('investorForm');
+            const successBox = document.getElementById('successMessage');
+            
+            form.style.display = 'none';
+            successBox.classList.remove('hidden');
+        }
+
+        // Run calculation on initial page load
+        window.onload = function() {
+            calculateROI();
+        };
+    </script>
+</body>
+</html>
